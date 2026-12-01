@@ -1,0 +1,503 @@
+<?xml version='1.0' encoding='utf-8'?>
+<robot name="CV_Armv1">
+    <link name="Fore_arm">
+        <inertial>
+            <origin xyz="-2.8584973357226317e-08 -5.185532771179169e-08 0.14136520353315774" rpy="0.0 -0.0 0.0" />
+            <mass value="41.140438528360086" />
+            <inertia ixx="0.5377104928197269" iyy="0.5377104985719647" izz="0.19999987361043736" ixy="6.962697152168573e-08" iyz="2.2856794856807028e-07" ixz="-1.9413208152130323e-08" />
+        </inertial>
+        <visual name="Fore_arm_visual">
+            <origin xyz="-1.2079226507921704e-15 1.5631940186722204e-15 -0.30000000000000143" rpy="1.5707963267948966 -4.924795752569366e-17 1.98522369178204e-17" />
+            <geometry>
+                <mesh filename="meshes/Fore_arm.stl" scale="0.001 0.001 0.001" />
+            </geometry>
+        </visual>
+        <collision name="Fore_arm_collision">
+            <origin xyz="-1.2079226507921704e-15 1.5631940186722204e-15 -0.30000000000000143" rpy="1.5707963267948966 -4.924795752569366e-17 1.98522369178204e-17" />
+            <geometry>
+                <mesh filename="meshes/Fore_arm.stl" scale="0.001 0.001 0.001" />
+            </geometry>
+        </collision>
+    </link>
+    <link name="bicep">
+        <inertial>
+            <origin xyz="4.263256414560601e-16 0.0 0.16010952600985603" rpy="0.0 -0.0 0.0" />
+            <mass value="9.200404328659062" />
+            <inertia ixx="0.13249028040460864" iyy="0.13172765917040508" izz="0.11045376131217743" ixy="-9.43689570931383e-16" iyz="0.0" ixz="8.326672684688674e-16" />
+        </inertial>
+        <visual name="bicep_visual">
+            <origin xyz="0.35000000000000014 0.0 0.0" rpy="1.5707963267948966 2.157041537713704e-31 0.0" />
+            <geometry>
+                <mesh filename="meshes/bicep.stl" scale="0.001 0.001 0.001" />
+            </geometry>
+        </visual>
+        <collision name="bicep_collision">
+            <origin xyz="0.35000000000000014 0.0 0.0" rpy="1.5707963267948966 2.157041537713704e-31 0.0" />
+            <geometry>
+                <mesh filename="meshes/bicep.stl" scale="0.001 0.001 0.001" />
+            </geometry>
+        </collision>
+    </link>
+    <link name="Wrist_and_palm">
+        <inertial>
+            <origin xyz="0.00021933083705275358 -0.0011975777657272603 -0.012284075760808122" rpy="0.0 -0.0 0.0" />
+            <mass value="15.292421488118846" />
+            <inertia ixx="0.05715680290992964" iyy="0.055614434849012184" izz="0.03295378242654047" ixy="2.6272414457739757e-05" iyz="-0.002172828806195071" ixz="0.0004411855800368071" />
+        </inertial>
+        <visual name="Wrist_and_palm_visual">
+            <origin xyz="-0.07500000000002026 -0.8750000000000395 -1.1652900866465644e-14" rpy="1.5228270033861732e-14 9.613463273801719e-15 -8.792377792453645e-17" />
+            <geometry>
+                <mesh filename="meshes/Wrist_and_palm.stl" scale="0.001 0.001 0.001" />
+            </geometry>
+        </visual>
+        <collision name="Wrist_and_palm_collision">
+            <origin xyz="-0.07500000000002026 -0.8750000000000395 -1.1652900866465644e-14" rpy="1.5228270033861732e-14 9.613463273801719e-15 -8.792377792453645e-17" />
+            <geometry>
+                <mesh filename="meshes/Wrist_and_palm.stl" scale="0.001 0.001 0.001" />
+            </geometry>
+        </collision>
+    </link>
+    <link name="index2-1">
+        <inertial>
+            <origin xyz="0.0011657687306400532 0.01566705417476868 -0.0029991783151145056" rpy="0.0 -0.0 4.379057696771455e-47" />
+            <mass value="0.04713711222742857" />
+            <inertia ixx="4.2818328206684075e-06" iyy="2.034971488637516e-06" izz="3.968781238178343e-06" ixy="-1.5701545249321297e-08" iyz="1.1375650346739897e-10" ixz="2.3482137109107596e-13" />
+        </inertial>
+        <visual name="index2-1_visual">
+            <origin xyz="0.3450265240353615 -0.9482543612098158 -0.14490701931522965" rpy="4.034871395329839e-13 -3.0819636649345133e-15 2.976227469854181e-14" />
+            <geometry>
+                <mesh filename="meshes/index2-1.stl" scale="0.001 0.001 0.001" />
+            </geometry>
+        </visual>
+        <collision name="index2-1_collision">
+            <origin xyz="0.3450265240353615 -0.9482543612098158 -0.14490701931522965" rpy="4.034871395329839e-13 -3.0819636649345133e-15 2.976227469854181e-14" />
+            <geometry>
+                <mesh filename="meshes/index2-1.stl" scale="0.001 0.001 0.001" />
+            </geometry>
+        </collision>
+    </link>
+    <link name="middle3">
+        <inertial>
+            <origin xyz="0.0005787972981544609 0.020788516042855747 -0.0030000180989581795" rpy="0.0 -0.0 -2.189528854617704e-47" />
+            <mass value="0.0701863832954655" />
+            <inertia ixx="8.740999293987972e-06" iyy="3.0647308583223176e-06" izz="8.137100439564726e-06" ixy="1.252217872536182e-08" iyz="1.6455265740319922e-11" ixz="3.077658131444871e-12" />
+        </inertial>
+        <visual name="middle3_visual">
+            <origin xyz="0.3443374940353622 -0.9886741012098057 -0.17108201931524547" rpy="4.0354265068421855e-13 -3.081963664934515e-15 2.976227469854181e-14" />
+            <geometry>
+                <mesh filename="meshes/middle3.stl" scale="0.001 0.001 0.001" />
+            </geometry>
+        </visual>
+        <collision name="middle3_collision">
+            <origin xyz="0.3443374940353622 -0.9886741012098057 -0.17108201931524547" rpy="4.0354265068421855e-13 -3.081963664934515e-15 2.976227469854181e-14" />
+            <geometry>
+                <mesh filename="meshes/middle3.stl" scale="0.001 0.001 0.001" />
+            </geometry>
+        </collision>
+    </link>
+    <link name="thumb1-1">
+        <inertial>
+            <origin xyz="0.00956554572998499 0.011567350985846759 -0.002962496606926424" rpy="0.0 8.077935669463161e-28 0.0" />
+            <mass value="0.03275799185870827" />
+            <inertia ixx="2.078248152660342e-06" iyy="1.7194294367823752e-06" izz="3.354059377569385e-06" ixy="-9.38500119136694e-07" iyz="-2.924506336640916e-13" ixz="-1.5385422747473891e-13" />
+        </inertial>
+        <visual name="thumb1-1_visual">
+            <origin xyz="0.1357305504409466 -0.8099810660483595 0.3455000040361245" rpy="0.007176199977175764 -1.5707963267892968 0" />
+            <geometry>
+                <mesh filename="meshes/thumb1-1.stl" scale="0.001 0.001 0.001" />
+            </geometry>
+        </visual>
+        <collision name="thumb1-1_collision">
+            <origin xyz="0.1357305504409466 -0.8099810660483595 0.3455000040361245" rpy="0.007176199977175764 -1.5707963267892968 0" />
+            <geometry>
+                <mesh filename="meshes/thumb1-1.stl" scale="0.001 0.001 0.001" />
+            </geometry>
+        </collision>
+    </link>
+    <link name="little3">
+        <inertial>
+            <origin xyz="0.0004891654076317397 0.016536638747703024 -0.0029999259199365723" rpy="0.0 -0.0 -1.0947644256838982e-46" />
+            <mass value="0.045681717507552774" />
+            <inertia ixx="3.909609356644861e-06" iyy="1.6466355179378667e-06" izz="3.591350139497962e-06" ixy="-1.3323659799144988e-08" iyz="-1.7413904405250532e-11" ixz="-3.0722984985326405e-13" />
+        </inertial>
+        <visual name="little3_visual">
+            <origin xyz="0.34427524403536147 -0.9723310912097876 -0.22365701931523846" rpy="4.0252697008903075e-13 -3.0819636649345082e-15 2.976227469854181e-14" />
+            <geometry>
+                <mesh filename="meshes/little3.stl" scale="0.001 0.001 0.001" />
+            </geometry>
+        </visual>
+        <collision name="little3_collision">
+            <origin xyz="0.34427524403536147 -0.9723310912097876 -0.22365701931523846" rpy="4.0252697008903075e-13 -3.0819636649345082e-15 2.976227469854181e-14" />
+            <geometry>
+                <mesh filename="meshes/little3.stl" scale="0.001 0.001 0.001" />
+            </geometry>
+        </collision>
+    </link>
+    <link name="middle2-1">
+        <inertial>
+            <origin xyz="0.0011124877849624949 0.01851185681017796 -0.0030003877548915626" rpy="0.0 -0.0 -4.271477686723888e-56" />
+            <mass value="0.05699896332704681" />
+            <inertia ixx="6.380295210300924e-06" iyy="2.4974000264743612e-06" izz="6.003468301638004e-06" ixy="3.9129909338783686e-08" iyz="3.4253108547090263e-10" ixz="-4.08142079961809e-12" />
+        </inertial>
+        <visual name="middle2-1_visual">
+            <origin xyz="0.34505636403536216 -0.9529620512098056 -0.17115701931523147" rpy="4.035981618354457e-13 -3.0819636649345165e-15 2.976227469854181e-14" />
+            <geometry>
+                <mesh filename="meshes/middle2-1.stl" scale="0.001 0.001 0.001" />
+            </geometry>
+        </visual>
+        <collision name="middle2-1_collision">
+            <origin xyz="0.34505636403536216 -0.9529620512098056 -0.17115701931523147" rpy="4.035981618354457e-13 -3.0819636649345165e-15 2.976227469854181e-14" />
+            <geometry>
+                <mesh filename="meshes/middle2-1.stl" scale="0.001 0.001 0.001" />
+            </geometry>
+        </collision>
+    </link>
+    <link name="ring1">
+        <inertial>
+            <origin xyz="0.0011657707807901118 0.002999178315248656 0.0156670511635906" rpy="0.0 -7.171369630167699e-49 0.0" />
+            <mass value="0.0471371122274045" />
+            <inertia ixx="4.281832820640652e-06" iyy="3.9687812381922205e-06" izz="2.034971488630576e-06" ixy="-2.3481953644573326e-13" iyz="-1.1375653819196105e-10" ixz="-1.5701545245319063e-08" />
+        </inertial>
+        <visual name="ring1_visual">
+            <origin xyz="0.34577524403537935 0.1974820193152037 -0.9172500012097985" rpy="1.570796326795285 -2.976227469854185e-14 -3.0819636649340558e-15" />
+            <geometry>
+                <mesh filename="meshes/ring1.stl" scale="0.001 0.001 0.001" />
+            </geometry>
+        </visual>
+        <collision name="ring1_collision">
+            <origin xyz="0.34577524403537935 0.1974820193152037 -0.9172500012097985" rpy="1.570796326795285 -2.976227469854185e-14 -3.0819636649340558e-15" />
+            <geometry>
+                <mesh filename="meshes/ring1.stl" scale="0.001 0.001 0.001" />
+            </geometry>
+        </collision>
+    </link>
+    <link name="little2-1">
+        <inertial>
+            <origin xyz="0.0010537919835987353 0.014577241514870139 -0.003000013257507561" rpy="0.0 -0.0 -1.0947644256838982e-46" />
+            <mass value="0.03484395826117597" />
+            <inertia ixx="2.626026148921934e-06" iyy="1.2104153739554702e-06" izz="2.4676866053618962e-06" ixy="-8.040239440378072e-09" iyz="7.125059560232405e-13" ixz="-5.460999993632483e-13" />
+        </inertial>
+        <visual name="little2-1_visual">
+            <origin xyz="0.34502524403536206 -0.9447905412097862 -0.22373201931522757" rpy="4.032056806490051e-13 -3.0819636649345082e-15 2.976227469854181e-14" />
+            <geometry>
+                <mesh filename="meshes/little2-1.stl" scale="0.001 0.001 0.001" />
+            </geometry>
+        </visual>
+        <collision name="little2-1_collision">
+            <origin xyz="0.34502524403536206 -0.9447905412097862 -0.22373201931522757" rpy="4.032056806490051e-13 -3.0819636649345082e-15 2.976227469854181e-14" />
+            <geometry>
+                <mesh filename="meshes/little2-1.stl" scale="0.001 0.001 0.001" />
+            </geometry>
+        </collision>
+    </link>
+    <link name="thumb2">
+        <inertial>
+            <origin xyz="-0.0011124929621372814 -0.018520884348556876 -0.0029440970988639493" rpy="0.0 4.0389678347315804e-28 0.0" />
+            <mass value="0.05699893493297496" />
+            <inertia ixx="6.380293012031581e-06" iyy="2.497484490976228e-06" izz="6.003378998798075e-06" ixy="3.912958019274639e-08" iyz="1.037801953051233e-08" ixz="-1.1526664418117598e-10" />
+        </inertial>
+        <visual name="thumb2_visual">
+            <origin xyz="-0.34846250403314605 0.5652542393320052 -0.6254249234348843" rpy="0.7011715040611479 3.5204289317398757e-12 -3.1415926535897643" />
+            <geometry>
+                <mesh filename="meshes/thumb2.stl" scale="0.001 0.001 0.001" />
+            </geometry>
+        </visual>
+        <collision name="thumb2_collision">
+            <origin xyz="-0.34846250403314605 0.5652542393320052 -0.6254249234348843" rpy="0.7011715040611479 3.5204289317398757e-12 -3.1415926535897643" />
+            <geometry>
+                <mesh filename="meshes/thumb2.stl" scale="0.001 0.001 0.001" />
+            </geometry>
+        </collision>
+    </link>
+    <link name="ring3">
+        <inertial>
+            <origin xyz="-0.0005853892945426509 -0.020152731911682906 -0.0029998343921607785" rpy="0.0 -0.0 0.0" />
+            <mass value="0.07130129888895899" />
+            <inertia ixx="9.031944516874058e-06" iyy="3.107976527236277e-06" izz="8.437380272230389e-06" ixy="-4.0614612801253983e-10" iyz="5.233104589562914e-10" ixz="-4.696249536845967e-11" />
+        </inertial>
+        <visual name="ring3_visual">
+            <origin xyz="-0.3442778040360274 0.9792587212080182 -0.19733201932289335" rpy="9.409449781857031e-12 -3.3943916241985474e-12 -3.1415926535897634" />
+            <geometry>
+                <mesh filename="meshes/ring3.stl" scale="0.001 0.001 0.001" />
+            </geometry>
+        </visual>
+        <collision name="ring3_collision">
+            <origin xyz="-0.3442778040360274 0.9792587212080182 -0.19733201932289335" rpy="9.409449781857031e-12 -3.3943916241985474e-12 -3.1415926535897634" />
+            <geometry>
+                <mesh filename="meshes/ring3.stl" scale="0.001 0.001 0.001" />
+            </geometry>
+        </collision>
+    </link>
+    <link name="little1-1">
+        <inertial>
+            <origin xyz="0.0010537919837531275 0.0030000132574977555 0.01457723797176584" rpy="0.0 8.366309454201463e-49 0.0" />
+            <mass value="0.034843958261176255" />
+            <inertia ixx="2.6260261489358117e-06" iyy="2.4676866054035296e-06" izz="1.2104153739624086e-06" ixy="5.460989763219449e-13" iyz="-7.125267921181973e-13" ixz="-8.040239445521461e-09" />
+        </inertial>
+        <visual name="little1-1_visual">
+            <origin xyz="0.34577524403537824 0.2238070193152035 -0.9172500012097886" rpy="1.570796326795284 -2.976227469854185e-14 -3.081963664934053e-15" />
+            <geometry>
+                <mesh filename="meshes/little1-1.stl" scale="0.001 0.001 0.001" />
+            </geometry>
+        </visual>
+        <collision name="little1-1_collision">
+            <origin xyz="0.34577524403537824 0.2238070193152035 -0.9172500012097886" rpy="1.570796326795284 -2.976227469854185e-14 -3.081963664934053e-15" />
+            <geometry>
+                <mesh filename="meshes/little1-1.stl" scale="0.001 0.001 0.001" />
+            </geometry>
+        </collision>
+    </link>
+    <link name="index1-1">
+        <inertial>
+            <origin xyz="0.0011657707807989138 0.002999178315103137 0.01566705116359401" rpy="0.0 -7.171369630167699e-49 0.0" />
+            <mass value="0.047137112227428446" />
+            <inertia ixx="4.2818328206684075e-06" iyy="3.968781238247732e-06" izz="2.0349714886097594e-06" ixy="-2.348221385309472e-13" iyz="-1.1375650349749153e-10" ixz="-1.570154523924753e-08" />
+        </inertial>
+        <visual name="index1-1_visual">
+            <origin xyz="0.34577524403537935 0.14498201931520371 -0.9172500012098178" rpy="1.570796326795285 -2.976227469854185e-14 -3.0819636649340558e-15" />
+            <geometry>
+                <mesh filename="meshes/index1-1.stl" scale="0.001 0.001 0.001" />
+            </geometry>
+        </visual>
+        <collision name="index1-1_collision">
+            <origin xyz="0.34577524403537935 0.14498201931520371 -0.9172500012098178" rpy="1.570796326795285 -2.976227469854185e-14 -3.0819636649340558e-15" />
+            <geometry>
+                <mesh filename="meshes/index1-1.stl" scale="0.001 0.001 0.001" />
+            </geometry>
+        </collision>
+    </link>
+    <link name="index3">
+        <inertial>
+            <origin xyz="0.0005853892947178618 0.02015273191083679 -0.002999832598653569" rpy="0.0 -0.0 4.379057696801325e-47" />
+            <mass value="0.07130129888903267" />
+            <inertia ixx="9.031902567263606e-06" iyy="3.1079346261009277e-06" izz="8.43729331806431e-06" ixy="-4.0613605794410497e-10" iyz="-3.9542562486315496e-10" ixz="2.484654386995602e-11" />
+        </inertial>
+        <visual name="index3_visual">
+            <origin xyz="0.34427780403536146 -0.9792587212098158 -0.14483201931524164" rpy="4.0326509492805963e-13 -3.0819636649345066e-15 2.976227469854181e-14" />
+            <geometry>
+                <mesh filename="meshes/index3.stl" scale="0.001 0.001 0.001" />
+            </geometry>
+        </visual>
+        <collision name="index3_collision">
+            <origin xyz="0.34427780403536146 -0.9792587212098158 -0.14483201931524164" rpy="4.0326509492805963e-13 -3.0819636649345066e-15 2.976227469854181e-14" />
+            <geometry>
+                <mesh filename="meshes/index3.stl" scale="0.001 0.001 0.001" />
+            </geometry>
+        </collision>
+    </link>
+    <link name="middle1-1">
+        <inertial>
+            <origin xyz="0.0011124921257096077 0.0030003877548779203 0.01851185750251176" rpy="0.0 4.660061916807223e-49 0.0" />
+            <mass value="0.05699896332704677" />
+            <inertia ixx="6.380295210300924e-06" iyy="6.0034683016796375e-06" izz="2.497400026481302e-06" ixy="4.081421817896511e-12" iyz="-3.4253109940174663e-10" ixz="3.912990933893136e-08" />
+        </inertial>
+        <visual name="middle1-1_visual">
+            <origin xyz="0.34577524403537935 0.17123201931520385 -0.9172500012098082" rpy="1.570796326795285 -2.976227469854185e-14 -3.081963664934058e-15" />
+            <geometry>
+                <mesh filename="meshes/middle1-1.stl" scale="0.001 0.001 0.001" />
+            </geometry>
+        </visual>
+        <collision name="middle1-1_collision">
+            <origin xyz="0.34577524403537935 0.17123201931520385 -0.9172500012098082" rpy="1.570796326795285 -2.976227469854185e-14 -3.081963664934058e-15" />
+            <geometry>
+                <mesh filename="meshes/middle1-1.stl" scale="0.001 0.001 0.001" />
+            </geometry>
+        </collision>
+    </link>
+    <link name="ring2">
+        <inertial>
+            <origin xyz="-0.0011657687306417053 -0.015667054174790564 -0.0029991783153968756" rpy="0.0 -0.0 0.0" />
+            <mass value="0.047137112227404424" />
+            <inertia ixx="4.281832820585141e-06" iyy="2.0349714886375133e-06" izz="3.968781238150589e-06" ixy="-1.570154525539322e-08" iyz="-1.137565206980141e-10" ixz="-2.3481958883376615e-13" />
+        </inertial>
+        <visual name="ring2_visual">
+            <origin xyz="-0.3450265240360274 0.9482543612080181 -0.19740701932259755" rpy="9.406951780051445e-12 -3.393447934627568e-12 -3.1415926535897634" />
+            <geometry>
+                <mesh filename="meshes/ring2.stl" scale="0.001 0.001 0.001" />
+            </geometry>
+        </visual>
+        <collision name="ring2_collision">
+            <origin xyz="-0.3450265240360274 0.9482543612080181 -0.19740701932259755" rpy="9.406951780051445e-12 -3.393447934627568e-12 -3.1415926535897634" />
+            <geometry>
+                <mesh filename="meshes/ring2.stl" scale="0.001 0.001 0.001" />
+            </geometry>
+        </collision>
+    </link>
+    <link name="thumb3-1">
+        <inertial>
+            <origin xyz="-0.0007345225025361924 -0.0195357855015601 -0.0029405803816578667" rpy="0.0 -0.0 0.0" />
+            <mass value="0.07825207138797134" />
+            <inertia ixx="9.214443784211213e-06" iyy="4.050436624886002e-06" izz="8.433604776253567e-06" ixy="3.5648709512591194e-10" iyz="1.33491417413027e-08" ixz="-6.407271141448158e-12" />
+        </inertial>
+        <visual name="thumb3-1_visual">
+            <origin xyz="-0.3477436240331466 0.6009663430509066 -0.6254584825665921" rpy="0.7011715040611528 3.5176781457785287e-12 -3.141592653589764" />
+            <geometry>
+                <mesh filename="meshes/thumb3-1.stl" scale="0.001 0.001 0.001" />
+            </geometry>
+        </visual>
+        <collision name="thumb3-1_collision">
+            <origin xyz="-0.3477436240331466 0.6009663430509066 -0.6254584825665921" rpy="0.7011715040611528 3.5176781457785287e-12 -3.141592653589764" />
+            <geometry>
+                <mesh filename="meshes/thumb3-1.stl" scale="0.001 0.001 0.001" />
+            </geometry>
+        </collision>
+    </link>
+    <link name="base_link">
+        <inertial>
+            <origin xyz="0.05000000000000007 0.2285781670139523 -0.8999999999999999" rpy="0.0 0.0 0.0" />
+            <mass value="1093.2429301487077" />
+            <inertia ixx="95.1590216442869" iyy="94.65047018702057" izz="73.1969126154449" ixy="1.0658141036401503e-14" iyz="8.526512829121202e-14" ixz="6.394884621840902e-14" />
+        </inertial>
+        <visual name="base_link_visual">
+            <origin xyz="0.0 0.0 0.0" rpy="0.0 0.0 0.0" />
+            <geometry>
+                <mesh filename="meshes/base_link.stl" scale="0.001 0.001 0.001" />
+            </geometry>
+        </visual>
+        <collision name="base_link_collision">
+            <origin xyz="0.0 0.0 0.0" rpy="0.0 0.0 0.0" />
+            <geometry>
+                <mesh filename="meshes/base_link.stl" scale="0.001 0.001 0.001" />
+            </geometry>
+        </collision>
+    </link>
+    <joint name="Wrist_and_palm_Revolute-26" type="continuous">
+        <origin xyz="0.004224740000000003 0.029631020000000063 -0.19226630999999997" rpy="3.1415926535894214 1.0208005946010529e-32 -2.387947778098964e-31" />
+        <parent link="Wrist_and_palm" />
+        <child link="little1-1" />
+        <axis xyz="-2.387947778098964e-31 -1.0 -3.7167668844959995e-13" />
+    </joint>
+    <joint name="little1-1_Revolute-27" type="continuous">
+        <origin xyz="0.0007499999999993623 7.499999998984208e-05 0.027540539999999964" rpy="1.5707963267948812 1.762054243233185e-30 1.5563567480126442e-31" />
+        <parent link="little1-1" />
+        <child link="little2-1" />
+        <axis xyz="-3.944304526105059e-31 -3.8696823523298926e-13 1.0" />
+    </joint>
+    <joint name="little2-1_Revolute-28" type="continuous">
+        <origin xyz="0.0007499999999999929 0.02754054999999994 -7.499999998927364e-05" rpy="0.0 -0.0 -1.0947644256838982e-46" />
+        <parent link="little2-1" />
+        <child link="little3" />
+        <axis xyz="-3.944304526105059e-31 -3.8696823523298926e-13 1.0" />
+    </joint>
+    <joint name="Wrist_and_palm_Revolute-29" type="continuous">
+        <origin xyz="0.004224740000000003 0.0033810200000000635 -0.19226630999999997" rpy="3.1415926535894214 1.0208005946010529e-32 -2.387947778098964e-31" />
+        <parent link="Wrist_and_palm" />
+        <child link="ring1" />
+        <axis xyz="-2.387947778098964e-31 -1.0 -3.717634246233988e-13" />
+    </joint>
+    <joint name="ring1_Revolute-30" type="continuous">
+        <origin xyz="0.0007487199999992811 7.499999998856311e-05 0.03100436000000002" rpy="-1.5707963267858778 -3.057715420055837e-23 -3.141592653586403" />
+        <parent link="ring1" />
+        <child link="ring2" />
+        <axis xyz="3.3903659709623653e-12 9.390599409205158e-12 1.0" />
+    </joint>
+    <joint name="ring2_Revolute-31" type="continuous">
+        <origin xyz="-0.0007487200000002581 -0.031004360000000588 -7.499999970619343e-05" rpy="2.4980018055859324e-15 -9.436895709794468e-16 -8.471497655309802e-27" />
+        <parent link="ring2" />
+        <child link="ring3" />
+        <axis xyz="3.3913096605333448e-12 9.393097411010744e-12 1.0" />
+    </joint>
+    <joint name="Wrist_and_palm_Revolute-32" type="continuous">
+        <origin xyz="0.004224740000000003 -0.022868979999999938 -0.19226630999999997" rpy="3.1415926535894214 1.0208005946010529e-32 -2.387947778098964e-31" />
+        <parent link="Wrist_and_palm" />
+        <child link="middle1-1" />
+        <axis xyz="-2.387947778098964e-31 -1.0 -3.7185016079719764e-13" />
+    </joint>
+    <joint name="middle1-1_Revolute-33" type="continuous">
+        <origin xyz="0.000718879999999169 7.499999998685781e-05 0.0357120500000002" rpy="1.5707963267948812 -4.192584831997493e-31 1.556356748004536e-31" />
+        <parent link="middle1-1" />
+        <child link="middle2-1" />
+        <axis xyz="-3.944304526105059e-31 -3.872457909891463e-13 1.0" />
+    </joint>
+    <joint name="middle2-1_Revolute-34" type="continuous">
+        <origin xyz="0.0007188700000000025 0.0357120500000002 -7.499999998600515e-05" rpy="5.551115122716837e-17 -0.0 -4.271477686723888e-56" />
+        <parent link="middle2-1" />
+        <child link="middle3" />
+        <axis xyz="-3.944304526105059e-31 -3.8719027983791914e-13 1.0" />
+    </joint>
+    <joint name="Wrist_and_palm_Revolute-35" type="continuous">
+        <origin xyz="0.004224740000000003 -0.04911897999999994 -0.19226630999999997" rpy="3.1415926535894214 1.0208005946010529e-32 -2.387947778098964e-31" />
+        <parent link="Wrist_and_palm" />
+        <child link="index1-1" />
+        <axis xyz="-2.387947778098964e-31 -1.0 -3.717634246233988e-13" />
+    </joint>
+    <joint name="index1-1_Revolute-36" type="continuous">
+        <origin xyz="0.0007487199999992811 7.499999998856311e-05 0.031004360000000303" rpy="1.5707963267948812 -4.192584831997492e-31 1.5563567480045364e-31" />
+        <parent link="index1-1" />
+        <child link="index2-1" />
+        <axis xyz="-3.944304526105059e-31 -3.871347686866845e-13 1.0" />
+    </joint>
+    <joint name="index2-1_Revolute-37" type="continuous">
+        <origin xyz="0.0007487200000000005 0.03100436000000002 -7.499999998785257e-05" rpy="2.22044604924274e-16 -0.0 4.379057696771455e-47" />
+        <parent link="index2-1" />
+        <child link="index3" />
+        <axis xyz="-3.944304526105059e-31 -3.869127240817602e-13 1.0" />
+    </joint>
+    <!-- Thumb-palm ball joint: 3 revolute joints in series (X, Y, original Z axis) meeting at the same point -->
+    <link name="thumb_ball_x">
+        <inertial>
+            <origin xyz="0 0 0" rpy="0 0 0" />
+            <mass value="1e-06" />
+            <inertia ixx="1e-12" iyy="1e-12" izz="1e-12" ixy="0" iyz="0" ixz="0" />
+        </inertial>
+    </link>
+    <link name="thumb_ball_y">
+        <inertial>
+            <origin xyz="0 0 0" rpy="0 0 0" />
+            <mass value="1e-06" />
+            <inertia ixx="1e-12" iyy="1e-12" izz="1e-12" ixy="0" iyz="0" ixz="0" />
+        </inertial>
+    </link>
+    <!-- PROPOSED LIMITS (rad) - edit freely. Y range kept well inside +/-pi/2 to avoid X-Y-Z gimbal lock. -->
+    <joint name="Wrist_and_palm_Revolute-38_x" type="revolute">
+        <origin xyz="0.004574980000000002 -0.06418648000000005 -0.08595054000000005" rpy="-1.5707963267948735 -0.004136396714149907 -1.5707963268004923" />
+        <parent link="Wrist_and_palm" />
+        <child link="thumb_ball_x" />
+        <axis xyz="1.0 0.0 0.0" />
+        <limit lower="-0.8" upper="0.8" effort="10" velocity="10" />
+    </joint>
+    <joint name="Wrist_and_palm_Revolute-38_y" type="revolute">
+        <origin xyz="0 0 0" rpy="0 0 0" />
+        <parent link="thumb_ball_x" />
+        <child link="thumb_ball_y" />
+        <axis xyz="0.0 1.0 0.0" />
+        <limit lower="-0.7" upper="0.7" effort="10" velocity="10" />
+    </joint>
+    <joint name="Wrist_and_palm_Revolute-38" type="revolute">
+        <origin xyz="0 0 0" rpy="0 0 0" />
+        <parent link="thumb_ball_y" />
+        <child link="thumb1-1" />
+        <axis xyz="-5.5956753945953174e-12 -3.154987338342997e-30 1.0" />
+        <limit lower="-0.5" upper="1.0" effort="10" velocity="10" />
+    </joint>
+    <joint name="thumb1-1_Revolute-39" type="continuous">
+        <origin xyz="0.016512689083803735 0.024558202930491293 -0.0029624999999076085" rpy="-2.447597349505824 1.5707963267862683 0" />
+        <parent link="thumb1-1" />
+        <child link="thumb2" />
+        <axis xyz="-3.54945024508514e-12 0.003039910439393112 0.9999954834425606" />
+    </joint>
+    <joint name="thumb2_Revolute-40" type="continuous">
+        <origin xyz="-0.0007188800000001195 -0.0357121037189026 3.355913170693725e-05" rpy="0.0 2.4980018053985243e-16 0.0" />
+        <parent link="thumb2" />
+        <child link="thumb3-1" />
+        <axis xyz="-3.5497000441374428e-12 0.003039910439393112 0.9999954834425606" />
+    </joint>
+    <joint name="Fore_arm_Revolute-41" type="continuous">
+        <origin xyz="0.0 0.0 0.5" rpy="-3.141592653589793 -2.1179456980677782e-33 0.0" />
+        <parent link="Fore_arm" />
+        <child link="Wrist_and_palm" />
+        <axis xyz="1.0 9.860761315262648e-32 -9.684721146219132e-34" />
+    </joint>
+    <joint name="base_link_Revolute-44" type="continuous">
+        <origin xyz="0.05 0.5 -0.9" rpy="-1.5707963267948966 -0.0 0.0" />
+        <parent link="base_link" />
+        <child link="bicep" />
+        <axis xyz="0.0 0.0 1.0" />
+    </joint>
+    <joint name="bicep_Revolute-45" type="continuous">
+        <origin xyz="0.0 0.0 0.225" rpy="0.0 -0.0 0.0" />
+        <parent link="bicep" />
+        <child link="Fore_arm" />
+        <axis xyz="0.0 1.0 0.0" />
+    </joint>
+</robot>

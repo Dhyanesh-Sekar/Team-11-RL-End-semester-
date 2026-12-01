@@ -1,0 +1,22 @@
+<?xml version='1.0' encoding='utf-8'?>
+<robot name="DL_Sponge_Table">
+    <link name="Sponge_table">
+        <inertial>
+            <origin xyz="0.2750277295104606 0.4402235729948551 -0.34999999999999987" rpy="0.0 0.0 0.0" />
+            <mass value="436.04881370155124" />
+            <inertia ixx="37.354663791977515" iyy="39.58142239851806" izz="26.96523831031513" ixy="-0.0015189823482302245" iyz="1.4210854715202004e-14" ixz="-2.1316282072803006e-14" />
+        </inertial>
+        <visual name="Sponge_table_visual">
+            <origin xyz="0.0 0.0 0.0" rpy="0.0 0.0 0.0" />
+            <geometry>
+                <mesh filename="meshes/Sponge_table.stl" scale="0.001 0.001 0.001" />
+            </geometry>
+        </visual>
+        <collision name="Sponge_table_collision">
+            <origin xyz="0.0 0.0 0.0" rpy="0.0 0.0 0.0" />
+            <geometry>
+                <mesh filename="meshes/Sponge_table.stl" scale="0.001 0.001 0.001" />
+            </geometry>
+        </collision>
+    </link>
+</robot>
